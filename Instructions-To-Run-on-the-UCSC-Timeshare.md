@@ -28,4 +28,11 @@ You're now in the folder, with full access to all programs and calculators. I'll
 Since these programs are still a work in progress, you might notice some functions might be buggy, perhaps they give you a different result than what you expected, or just flat out don't run. I am currently one person coding this entire project, with the aid of one single chemistry professor to help me implement the necessary functions and logic to solve any chemistry question. I will continuously be improving and coding these calculators, if you are a UCSC student then you can tell your chemistry professor or TAs (since I can only assume they're the ones who told you about this program and I likely have communicated with them), or even leave a comment on this repository so that I can know what to fix. That's why it's also important to update this program at least every other week, or when you need to use these programs, to ensure you have full access to this program's features.
 
 ### How to update
-While on your timeshare, assuming you just logged in, just type the following the respective order: "_cd Chem_1A_Calculators_" _press the "Enter" key_ "_git pull_". That's it, and if you are already in the Chem_1A_Calculators folder in your timeshare, then you'd type "_git pull_".
+While on your timeshare, assuming you just logged in, just type the following the respective order: 
+> "_cd Chem_1A_Calculators_" 
+
+> _press the "Enter" key_ 
+
+> "_git pull_". 
+
+That's it, and if you are already in the Chem_1A_Calculators folder in your timeshare, then you'd type "_git pull_".
