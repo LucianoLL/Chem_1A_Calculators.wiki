@@ -9,7 +9,7 @@ type "make ./PeriodicTableClient"
 type "PeriodicTableClient"
 
 ### Step 4
-Just follow the program instructions, once you have it running instructions, on how to use the program will pop up.
+Just follow the program instructions, once you have it running, instructions on how to use the program will pop up.
 
 ### Step 5
 Once you are done, assuming you followed the program's instructions and know-how to end it, just type "make clean". This is mostly to maintain your timeshare, getting rid of any temporary files created by the program, really important since you'll most likely be working on the UCSC timeshare
