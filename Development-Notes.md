@@ -1,3 +1,6 @@
+# 05/21/2022
+Fixed a few minor bugs, and test cases. At the same time, I have also was able to have a few of the functions from the MolarMass ADT by removing the class from the MolarMass ADT. 
+
 # 05/20/2022
 Finally ran and tested the client file for the Periodic Table Database and it works.
 The formatting is one point and I haven't run into any issues, now I just need some other people to test it for me
