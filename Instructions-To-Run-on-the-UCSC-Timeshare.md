@@ -7,6 +7,8 @@ The UCSC timeshare is basically a computer/server on campus that all students ha
 ## Getting a "terminal"
 To access the timeshare, you'll need access to your computer's "terminal" or any terminal for that matter. But for now, since most students have varying computers, and thus each computer has a different type of "terminal", I think, for now, I recommend everyone install the Chrome SSH Extension, click this link/ or copy-paste it to install it: https://chrome.google.com/webstore/detail/secure-shell/iodihamcpbpeioajjeobimgagajmlibd?hl=en-US
 
+> Although, keep in mind that you can use any other method to access the timeshare that you prefer
+
 ## Logging into your timeshare
 Once you have installed the extension, you might be asking "What is this page?" or "What do I type?". Fear not, it's actually quite simple. For this example, we'll use **Sammy Slug** as an example. 
 > For the box that says _"username@hostname or free form text"_ just type your student ID from your email and @unix.ucsc.edu, so it'd be **"SSlug@unix.ucsc.edu"**. 
