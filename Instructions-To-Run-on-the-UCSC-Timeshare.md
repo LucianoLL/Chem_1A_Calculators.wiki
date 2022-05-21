@@ -16,7 +16,7 @@ Once you have installed the extension, you might be asking "What is this page?" 
 > After all that, you'd press the "Enter" key on your keyboard. You'll then be asked to type in a password, this would be either your UCSC Gold password or Blue password, try either one as I can't remember which one it is.
 
 ## Installing the program/programs
-Congrats! You should have full access to your UCSC timeshare. Now to actually install the program, it might be a little tough for those who get easily intimidated by computers, but fear not as I'll guide you through it type:
+Congrats! You should have full access to your UCSC timeshare. Now to actually install the program, it might be a little tough for those who get easily intimidated by computers, but fear not as I'll guide you through it, type:
 > "_git clone https://github.com/LucianoLL/Chem_1A_Calculators.git_" 
 
 > Now what you want to do is press the "enter" key on your keyboard, in which you'll see a bunch of wordy lines pop up, it's essentially telling you that it's downloading/cloning the repository.
