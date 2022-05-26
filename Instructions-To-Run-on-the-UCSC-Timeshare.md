@@ -15,6 +15,8 @@ Once you have installed the extension, you might be asking "What is this page?" 
 
 > At this point, it should autofill the other two boxes that say _"username"_ and _"hostname"_, but if it doesn't you can fill them in. In the box that says _"username"_ you'd type your student ID, for example, **"SSlug"**, and for the other box that says _"hostname"_ you'd type the second half, for example, _"unix.ucsc.edu"_. 
 
+> At this point, or perhaps at some point, you might be prompted if you'd like to create a "fingerprint", just type "yes" since you're the only one accessing your own timeshare.
+
 > After all that, you'd press the "Enter" key on your keyboard. You'll then be asked to type in a password, this would be either your UCSC Gold password or Blue password, try either one as I can't remember which one it is.
 
 ## Installing the program/programs
