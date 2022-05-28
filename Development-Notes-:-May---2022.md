@@ -2,11 +2,11 @@
 I finished coding up a version of the Molar Mass calculator, it's really only meant for testing. Right now I have it so that each program is constantly creating a new periodic table, nothing that the client should worry about directly, I fear that they might overload the timeshare, or use up too much of their data. For now, I will work on a way in which that only one Periodic Table object is created and can be used by different other client files.
 
 # 05/21/2022
-Fixed a few minor bugs, and test cases. At the same time, I have also was able to have a few of the functions from the MolarMass ADT by removing the class from the MolarMass ADT. 
+Fixed a few minor bugs, and test cases. At the same time, I have also been able to have a few of the functions running properly from the MolarMass ADT by removing the class from the MolarMass ADT. 
 
 # 05/20/2022
 Finally ran and tested the client file for the Periodic Table Database and it works.
-The formatting is one point and I haven't run into any issues, now I need some other people to test it for me
+The formatting is on point and I haven't run into any issues, now I need some other people to test it for me
 and see if they encounter any bugs.
 
 # 05/15/2022
