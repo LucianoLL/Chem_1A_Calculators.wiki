@@ -7,7 +7,7 @@ make sure you're in the Chem_1A_Calculators folder in your timeshare.
 type "make"
 
 ### Step 3
-type "Molar Mass Client"
+type "MolarMassClient"
 
 ### Step 4
 Follow the prompted instructions
