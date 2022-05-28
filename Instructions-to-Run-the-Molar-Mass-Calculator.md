@@ -15,5 +15,5 @@ Follow the prompted instructions
 ### Step 5
 When you're fully done utilizing the program, type "make clean"
 
-> Note: Keep in mind that this code is still being worked on, the code will terminate on its own. If you get the message "Program now terminating, try reinitializing", you only have to type "Molar Mass Client" to reinitialize the calculator.
+> Note: Keep in mind that this code is still being worked on, the code will terminate on its own. If you get the message "Program now terminating, try reinitializing", you only have to type "MolarMassClient" to reinitialize the calculator.
 
