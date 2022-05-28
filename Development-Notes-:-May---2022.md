@@ -1,3 +1,6 @@
+# 05/28/2022
+I finally made a Google form to take any feedback, a forum would be nice but the Google Form is more efficient on my end for fixing any issues. All files associated with the periodic table have been altered, not the periodic table is built within the header file and its accompanying .cpp files. It doesn't necessarily improve the speed, but it definitely makes it much easier to write these programs.
+
 # 05/26/2022
 I finished coding up a version of the Molar Mass calculator, it's really only meant for testing. Right now I have it so that each program is constantly creating a new periodic table, nothing that the client should worry about directly, I fear that they might overload the timeshare, or use up too much of their data. For now, I will work on a way in which that only one Periodic Table object is created and can be used by different other client files.
 
