@@ -15,5 +15,5 @@ Follow the prompted instructions
 ### Step 5
 When you're fully done utilizing the program, type "make clean"
 
-> Note: The code is now set to terminate whenever the user decides to do so.
+> Note: Your inputs must be precise in how they're represented in the periodic table, each compound is case sensitive.
 
