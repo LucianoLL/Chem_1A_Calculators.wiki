@@ -1,2 +1,0 @@
-# 06/01/2022
-Finally cleaned up the client file for the Molar Mass Client file and its associated CPP file. The client file now repeatedly asks for compounds until the user decides to terminate the program. The client file is much more cleaner now since I implemented most of the calculating into it's own function in the associated CPP file. It should make it much easier in the sense of utilizing molar mass in future client files.
